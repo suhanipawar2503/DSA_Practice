@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Sorting
@@ -22,5 +23,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2108-find-first-palindromic-string-in-the-array) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
