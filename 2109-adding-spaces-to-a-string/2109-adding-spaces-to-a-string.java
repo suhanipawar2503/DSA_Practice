@@ -9,7 +9,7 @@ class Solution {
         {
             if(spcIdx<spaces.length && i==spaces[spcIdx])
             {
-                sb.append(" ");
+                sb.append(' ');
                 sb.append(s.charAt(i));
                 spcIdx++;
             }else
