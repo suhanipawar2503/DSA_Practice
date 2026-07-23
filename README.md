@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0283-move-zeroes) |
+| [0443-string-compression](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0443-string-compression](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2109-adding-spaces-to-a-string) |
