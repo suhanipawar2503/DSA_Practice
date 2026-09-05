@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0443-string-compression](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -72,4 +73,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
+## Hash Table
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
