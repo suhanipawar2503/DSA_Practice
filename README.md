@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0283-move-zeroes) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0904-fruit-into-baskets) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0904-fruit-into-baskets) |
 ## Sliding Window
 |  |
