@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
