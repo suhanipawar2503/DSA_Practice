@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0015-3sum) |
+| [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1004-max-consecutive-ones-iii) |
 ## Greedy
 |  |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0904-fruit-into-baskets](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0904-fruit-into-baskets) |
 ## Sliding Window
 |  |
@@ -109,4 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1757-recyclable-and-low-fat-products](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1757-recyclable-and-low-fat-products) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
