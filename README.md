@@ -137,4 +137,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1492-the-kth-factor-of-n) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
