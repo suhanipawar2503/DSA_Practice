@@ -3,11 +3,10 @@ class Solution {
 
         Stack<Character> stack = new Stack<>();
 
-        if(s.length()==1){
-            return false;
-        }
+        int n=s.length();
+         if (n%2 != 0) return false;
 
-        for(int i=0;i<s.length();i++){
+        for(int i=0;i<n;i++){
 
             if(s.charAt(i)=='(' || s.charAt(i)=='[' || s.charAt(i)=='{')
             {
