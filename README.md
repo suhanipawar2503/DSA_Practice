@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 ## Simulation
 |  |
@@ -164,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/3477-fruits-into-baskets-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
