@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1004-max-consecutive-ones-iii) |
 | [3477-fruits-into-baskets-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/3477-fruits-into-baskets-ii) |
@@ -179,4 +180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
