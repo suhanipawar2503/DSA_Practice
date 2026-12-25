@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0704-binary-search) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0162-find-peak-element](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1004-max-consecutive-ones-iii) |
 | [3477-fruits-into-baskets-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/3477-fruits-into-baskets-ii) |
 ## Greedy
