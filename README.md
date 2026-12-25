@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0162-find-peak-element) |
 | [0219-contains-duplicate-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
@@ -170,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
