@@ -1,18 +1,18 @@
 class Solution {
     public int duplicateNumbersXOR(int[] nums) {
 
-        HashSet<Integer> set = new HashSet<>();
-        int ans=0;
-        for(int i=0;i<nums.length;i++){
-            if(set.contains(nums[i]))
-            {
-                ans=ans^nums[i];
-            }
-            else{
-                set.add(nums[i]);
-            }
+        int result = 0;
+        for( int i=0; i< nums.length ; i++){
+            for (int j=i+1 ; j<nums.length ; j++)
+            if(nums[i] == nums[j]){
+           result ^= nums[i]; 
+           
+            break;
+           }
+          
         }
-        return ans;
+            
+        return result;
         
     }
 }
