@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0977-squares-of-a-sorted-array) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1004-max-consecutive-ones-iii) |
 | [3477-fruits-into-baskets-ii](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/3477-fruits-into-baskets-ii) |
 ## Greedy
