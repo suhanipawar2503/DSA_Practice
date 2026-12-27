@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [2109-adding-spaces-to-a-string](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2109-adding-spaces-to-a-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -153,12 +155,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
 | [1492-the-kth-factor-of-n](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/1492-the-kth-factor-of-n) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/suhanipawar2503/LeetCodeProblems/tree/master/0268-missing-number) |
